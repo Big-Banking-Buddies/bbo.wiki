@@ -18,13 +18,16 @@ The wishlist page can help you record the items' names and the Amazon links of t
 
 ## Profile
 
-<p align="center"><img src="https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/profile.jpg" alt="profile" width="30%/></p>
-
-<p align="center"><img src="https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/updateprofile.jpg" alt="updateprofile" width="30%/></p>
-
-<p align="center"><img src="https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/budgetreset.jpg" alt="budgetreset" width="30%/>
-The profile page allows user to edit their profile such as their first name, last name, and password. The user can also reset the budget goal
-and its end date.
+<p align="center">
+<img src="https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/profile.jpg" alt="profile" width="30%"/>
+<img src="https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/updateprofile.jpg" alt="updateprofile" width="30%"/>
+<img src="https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/budgetreset.jpg" alt="budgetreset" width="30%"/>
 </p>
 
+The profile page allows user to edit their profile such as their first name, last name, and password. The user can also reset the budget goal
+and its end date.
+
+## Security notes
+
+something else
 
