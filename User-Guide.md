@@ -27,8 +27,4 @@ The wishlist page can help you record the items' names and the Amazon links of t
 The profile page allows user to edit their profile such as their first name, last name, and password. The user can also reset the budget goal
 and its end date.
 
-## Security notes
-
-1. Do not put any sensitive data into this project because this is not an official banking app. Just play around with it.
-2. The wishlist is currently stored in the local database, and only localhost supports this function.
 
