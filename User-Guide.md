@@ -29,5 +29,6 @@ and its end date.
 
 ## Security notes
 
-something else
+1. Do not put any sensitive data into this project because this is not an official banking app. Just play around with it.
+2. The wishlist is currently stored in the local databse.
 
