@@ -1,6 +1,15 @@
 ## Navbar
 You can click on the tabs of the Navbar and go to other pages.
 
+## Login/Signup/Password-Reset
+
+<p align="center">
+<img src="https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/login.jpg" alt="login" width="30%"/>
+<img src="https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/signup.jpg" alt="signup" width="30%"/>
+<img src="https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/reset.jpg" alt="reset" width="30%"/>
+</p>
+
+These are the component pages of user authentication. First of all, you need to sign up with a new account to use most of the functionalities of BBO. You can use your email to sign up so that once you forgot your password, you can use your email to reset the password. The length of your password should be at least 6.
 ## Dashboard
 ![dashboard](https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/dashboard.jpg)
 
