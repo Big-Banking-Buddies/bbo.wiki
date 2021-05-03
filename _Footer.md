@@ -1,1 +1,1 @@
-Copyright (c) 2021 Big Banking Buddies
+Copyright (c) 2021 Big Banking Buddies. All rights reserved.
