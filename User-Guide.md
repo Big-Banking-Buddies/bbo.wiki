@@ -9,7 +9,8 @@ You can click on the tabs of the Navbar and go to other pages.
 <img src="https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/reset.jpg" alt="reset" width="30%"/>
 </p>
 
-These are the component pages of user authentication. First of all, you need to sign up with a new account to use most of the functionalities of BBO. You can use your email to sign up so that once you forgot your password, you can use your email to reset the password. The length of your password should be at least 6.
+These are the component pages of user authentication. First of all, you need to sign up with a new account to use most of the functionalities of BBO. You can use your email to sign up so that once you forgot your password, you can use your email to reset the password. Your password should be at least 6 digits, containing upper/lower case letters, numbers, and some common symbols. 
+
 ## Dashboard
 ![dashboard](https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/dashboard.jpg)
 
@@ -39,4 +40,4 @@ and its end date.
 ## Admin
 ![admin](https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/admin.png)
 
-The admin page will list out all users of the app, and provide authorized users, such as administrators and managers, to mark accounts for suspicious activity. Marked accounts can have later administrative action taken in the future. Unauthorized users will be met with dialogue informing them that they lack the permission for the page. Current access to the page is done by attaching /admin to the end of the website link.
+The admin page will list out all users of the app, and provide authorized users, such as administrators and managers, to mark accounts for suspicious activity. Marked accounts can have later administrative action taken in the future. Unauthorized users will be met with dialogue informing them that they lack permission for the page. Current access to the page is done by attaching /admin to the end of the website link.
