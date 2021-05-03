@@ -27,4 +27,7 @@ The wishlist page can help you record the items' names and the Amazon links of t
 The profile page allows user to edit their profile such as their first name, last name, and password. The user can also reset the budget goal
 and its end date.
 
+## Admin
+![admin](https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/admin.png)
 
+The admin page will list out all users of the app, and provide authorized users, such as administrators and managers, to mark accounts for suspicious activity. Marked accounts can have later administrative action taken in the future. Unauthorized users will be met with dialogue informing them that they lack the permission for the page. Current access to the page is done by attaching /admin to the end of the website link.
