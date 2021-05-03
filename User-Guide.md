@@ -30,5 +30,5 @@ and its end date.
 ## Security notes
 
 1. Do not put any sensitive data into this project because this is not an official banking app. Just play around with it.
-2. The wishlist is currently stored in the local databse.
+2. The wishlist is currently stored in the local database, and only localhost supports this function.
 
