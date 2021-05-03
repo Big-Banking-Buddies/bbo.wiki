@@ -15,7 +15,6 @@ Nicholas Miyamoto-Pennywell<br/>
 <p align="center" width="100%">
 <img src="https://github.com/Big-Banking-Buddies/bbo/blob/main/public/img/yuhan.jpeg" alt="yuhan-photo" width="30%"/><br/>
 Yuhan Jiang<br/>
-Email: jiangyuh@hawaii.edu
 </p>
 
 
